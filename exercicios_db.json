@@ -1,0 +1,20 @@
+[
+    {
+        "id_exercicio": 1,
+        "nome": "Flexão Pegada Aberta (Braços abertos)",
+        "musculo": "Peitoral Maior, Deltóide Anterior, Tríceps Braquial",
+        "observacoes": "Foca muito na parte externa do peito e nos ombros. É excelente para dar ênfase ao peitoral e aumentar a largura do peito."
+    },
+    {
+        "id_exercicio": 2,
+        "nome": "Flexão Fechada (Diamante)",
+        "musculo": "Trícepes Braquial, Peitoral Maior, Deltóide Anterior",
+        "observacoes": "Trabalha a parte interna do peito e foca pesado nos tricícepes (Ideal para engrossar os braços)"
+    },
+    {
+        "id_exercicio": 3,
+        "nome": "Flexão Tradicional",
+        "musculo": "Peitoral Maior, Tríceps Braquial e Deltóide Anterior",
+        "observacoes": "Flexão mais equilibrada, excelente para aquecimento e fortalecimento dos musculos para fazer as variações da mesma."
+    }
+]
